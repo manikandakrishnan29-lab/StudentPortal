@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login">
+
+        <h1>Student Portal</h1>
+
+        <input type="text" id="username" placeholder="Enter Username">
+
+        <br><br>
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <br><br>
+
+        <button onclick="login()">Login</button>
+
+    </div>
+
+    <div id="dashboard" style="display:none;">
+
+        <img src="profile.jpg" width="120">
+
+        <h2 id="welcome"></h2>
+
+        <p id="datetime"></p>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
